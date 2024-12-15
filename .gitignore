@@ -5,3 +5,6 @@ guidline-postgres.txt
 .idea/
 test.db
 venv/
+text.md
+config.bat
+node_modules
